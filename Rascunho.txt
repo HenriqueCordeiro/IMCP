@@ -1,0 +1,67 @@
+Pensamento visual
+
+Tema: 
+
+Problema: Situação atual, impacto e meta temporal; específico, mensurável e temporal.
+
+Projeto: Desenhar solução, cronograma e responsáveis; Esforço organizado com escopo e entregáveis.
+
+SMART: o que é? Específica, Mensurável, Atingível, (?) e Temporal
+
+Meta Smart:
+
+
+Fase de Imersão tem como principal objetivo Entender profundamente o usuário.
+
+Mapa de empatia serve para Entender emoções, dores e desejos do usuário.
+
+HMW é ferramenta usada na fase de (???????)
+
+Agrupamento de insights é conhecido como (????????) User flow, Affinity Mapping, Benchmarking, Shadowing.
+
+Fase de Definição tem como o principal entregável a definição do problema. (a) MVP, (c) Canvas, (d) Protótipo.
+
+HMW tem como objetivo (???????)
+
+Fluxo envolvendo fases e artefatos
+
+Insight é (???)
+
+Teste A/B: como é? (???)
+
+Crazy 8s é uma técnica de (???????)
+
+Storyboard é um tipo de formulário: (?????)
+
+SCAMPER ajuda a gerar ideias? (??????)
+
+Ciclo Lean Startup: (?????)
+
+Pivot: (?????)
+
+Concierge: (????)
+
+BMC: (??????)
+
+VPC: (??????)
+
+Jobs são: (??????)
+
+CES: (?????)
+
+Build–Measure–Learn: O que é? Por onde começa?
+
+Wizard of Oz: (?????)
+
+WSJF (priorização): (?????)
+
+
+
+
+
+
+
+
+
+
+
